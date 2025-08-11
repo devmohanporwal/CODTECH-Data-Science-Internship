@@ -21,4 +21,4 @@ Each task is implemented in a separate Jupyter notebook with example datasets, r
 See `requirements.txt` for the full list of packages.
 
 ---
-*Author: Priyanshi Bansal*
+*Author: Dev Mohan Porwal*
